@@ -59,7 +59,7 @@ bella
 belle
 belli
 bello
-bensì
+bensi
 bocca
 bolla
 bollo
@@ -79,7 +79,7 @@ buono
 busta
 busto
 cadde
-caffè
+caffe
 calce
 calda
 caldo
@@ -104,7 +104,7 @@ cenni
 cenno
 cento
 cerca
-cercò
+cerco
 certa
 certe
 certi
@@ -404,7 +404,7 @@ mafia
 magia
 mamma
 manca
-mancò
+manco
 manda
 marca
 marmi
@@ -515,7 +515,6 @@ parlo
 parso
 parte
 parti
-partì
 parto
 parve
 passa
@@ -688,13 +687,12 @@ segna
 segni
 segno
 segue
-seguì
+segui
 senno
 sensi
 senso
 sente
 senti
-sentì
 sento
 senza
 seppe
@@ -813,7 +811,7 @@ tolto
 tomba
 tombe
 torna
-tornò
+torno
 torre
 torri
 torto
@@ -830,7 +828,6 @@ tutta
 tutte
 tutti
 tutto
-udire
 udire
 udito
 ultra
@@ -888,7 +885,7 @@ villa
 vinti
 vinto
 viola
-virtù
+virtu
 virus
 visse
 vista

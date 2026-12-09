@@ -2,131 +2,234 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>TURTLE – Word Puzzle Game with Bitcoin Lightning</title>
-    <link rel="icon" href="turtle.jpg" type="image/jpeg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Turtle Word Game</title>
+    <meta name="description" content="Turtle Word Game" />
+    <link rel="canonical" href="https://www.turtlewordgame.xyz/" />
+    <meta name="robots" content="max-image-preview:large" />
+    <meta name="theme-color" content="#121213" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <link rel="stylesheet" id="stylesheet" href="/style.css" />
+
+    <!-- Open Graph / social cards (X falls back to og:title, og:description and og:image) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Turtle Word Game" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://www.turtlewordgame.xyz/" />
+    <meta property="og:title" content="Turtle Word Game" />
+    <meta property="og:description" content="Turtle Word Game" />
+    <meta property="og:image" content="https://www.turtlewordgame.xyz/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Turtle Word Game: a cartoon turtle holding a pencil beside green and yellow letter tiles spelling TURTLE" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- The FAQ answers below are generated from the same text as the visible FAQ section; keep them identical. -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.turtlewordgame.xyz/#website",
+      "url": "https://www.turtlewordgame.xyz/",
+      "name": "Turtle Word Game",
+      "alternateName": [
+        "Turtle",
+        "TURTLE"
+      ],
+      "description": "Turtle Word Game",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.turtlewordgame.xyz/#org"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.turtlewordgame.xyz/#org",
+      "name": "Turtle Word Game",
+      "url": "https://www.turtlewordgame.xyz/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.turtlewordgame.xyz/icon-192.png",
+        "width": 192,
+        "height": 192
+      },
+      "sameAs": [
+        "https://github.com/ttooccooll/TURTLE"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.turtlewordgame.xyz/#webpage",
+      "url": "https://www.turtlewordgame.xyz/",
+      "name": "Turtle Word Game",
+      "description": "Turtle Word Game",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.turtlewordgame.xyz/#website"
+      },
+      "about": {
+        "@id": "https://www.turtlewordgame.xyz/#game"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.turtlewordgame.xyz/og-image.jpg",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": [
+        "VideoGame",
+        "WebApplication"
+      ],
+      "@id": "https://www.turtlewordgame.xyz/#game",
+      "name": "Turtle Word Game",
+      "alternateName": "Turtle",
+      "url": "https://www.turtlewordgame.xyz/",
+      "description": "A free, Wordle-style word game: guess the hidden five-letter word in six tries. One free game per day in 14 languages, with extra games for 100 sats over the Bitcoin Lightning Network.",
+      "image": "https://www.turtlewordgame.xyz/og-image.jpg",
+      "genre": [
+        "Word game",
+        "Puzzle"
+      ],
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "gamePlatform": "Web browser",
+      "playMode": "SinglePlayer",
+      "numberOfPlayers": 1,
+      "isAccessibleForFree": true,
+      "inLanguage": [
+        "af",
+        "nl",
+        "en",
+        "fr",
+        "de",
+        "it",
+        "pl",
+        "pt",
+        "es",
+        "sw",
+        "tr",
+        "vi",
+        "xh",
+        "zu"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "One free game per day. Extra games cost 100 sats each over the Bitcoin Lightning Network."
+      },
+      "author": {
+        "@id": "https://www.turtlewordgame.xyz/#org"
+      },
+      "publisher": {
+        "@id": "https://www.turtlewordgame.xyz/#org"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.turtlewordgame.xyz/#webpage"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.turtlewordgame.xyz/#faq",
+      "isPartOf": {
+        "@id": "https://www.turtlewordgame.xyz/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Turtle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turtle is a free, Wordle-style word game that runs in your browser. You have six tries to guess a hidden five-letter word, and after every guess the tiles turn green, yellow or grey to show how close you are."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Turtle free to play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every player gets one free game per day, and the free game resets at midnight UTC. If you want to keep playing the same day, each extra game costs 100 sats, paid over the Bitcoin Lightning Network."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there one daily word that everyone gets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Turtle picks a random word from the word list each time a game starts, so two players will usually get different words. What is daily is the free game: one per day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages can I play in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turtle has word lists in 14 languages: Afrikaans, Dutch, English, French, German, Italian, Polish, Portuguese, Spanish, Swahili, Turkish, Vietnamese, Xhosa and Zulu. Every language is played on the same 26-letter keyboard, so words are spelled without accents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I pay for extra games with Bitcoin Lightning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When your free game is used up, Turtle creates a Lightning invoice for 100 sats. If your browser has a WebLN wallet it can pay with one click; otherwise scan the QR code or copy the invoice into any Lightning wallet. The game starts as soon as the payment arrives."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Turtle collect my personal data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Turtle collects no personal data. There are no ads, no tracking, and no account, email or password. The only thing you can enter is an optional leaderboard username, and it can be anything you make up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I share my result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. After a game, players with a Nostr browser extension can post their result grid to Nostr straight from the game-over screen."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+
+    <!-- Deferred so nothing blocks first paint; they run in this order, before DOMContentLoaded. -->
     <script
       src="https://unpkg.com/webln@0.3.2/dist/webln.min.js"
       integrity="sha384-MpjpvOQqXz9nCoLUS/sR0bhLwGYuNPMOBN50jsqhnqAzDq0GiOI0u6oC5fHitzI2"
       crossorigin="anonymous"
+      defer
     ></script>
     <!-- Self-hosted (frozen from jsdelivr npm/qrcode build) so no third-party CDN is in the load path. -->
     <script
-      src="vendor/qrcode.min.js"
+      src="/vendor/qrcode.min.js"
       integrity="sha384-HGmnkDZJy7mRkoARekrrj0VjEFSh9a0Z8qxGri/kTTAJkgR8hqD1lHsYSh3JdzRi"
+      defer
     ></script>
-    <script src="script.js" defer></script>
-    <link rel="stylesheet" id="stylesheet" href="style.css" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
-    <meta
-        name="description"
-        content="Play Turtle, a daily word puzzle game inspired by Wordle. One free game per day, multiple languages, global leaderboard, and optional Bitcoin Lightning payments for extra plays."/>
-    <link rel="canonical" href="https://turtlewordgame.xyz/" />
-    
-    <!-- Open Graph tags for better social sharing -->
-    <meta property="og:title" content="TURTLE – Word Puzzle Game with Bitcoin Lightning" />
-    <meta property="og:description" content="Play Turtle, a daily word puzzle game with one free game per day, multiple languages, and Bitcoin Lightning payments for extra plays." />
-    <meta property="og:url" content="https://turtlewordgame.xyz/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://turtlewordgame.xyz/turtle.jpg" />
-    
-    <!-- Twitter Card tags -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="TURTLE – Word Puzzle Game with Bitcoin Lightning" />
-    <meta name="twitter:description" content="Play Turtle, a daily word puzzle game with one free game per day in multiple languages." />
-    <meta name="twitter:image" content="https://turtlewordgame.xyz/turtle.jpg" />
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "VideoGame",
-            "name": "Turtle Word Game",
-            "description": "A privacy-focused daily word puzzle game inspired by Wordle with optional Bitcoin Lightning payments for extra plays.",
-            "genre": ["Puzzle", "Word Game", "Bitcoin Game"],
-            "applicationCategory": "Game",
-            "operatingSystem": "Web",
-            "url": "https://turtlewordgame.xyz/",
-            "inLanguage": ["en", "fr", "de", "es", "pt", "it", "nl", "pl", "af", "sw", "tr", "vi", "xh", "zu"],
-            "offers": {
-                "@type": "Offer",
-                "price": "0",
-                "priceCurrency": "USD",
-                "description": "One free play per day, additional plays via Bitcoin Lightning payments"
-            },
-            "author": {
-                "@type": "Organization",
-                "name": "Turtle Word Game"
-            },
-            "keywords": "word game, puzzle game, Bitcoin Lightning, privacy focused, no data collection, ethical gaming, daily word puzzle",
-            "accessibilityFeature": ["highContrast", "alternativeText"],
-            "audience": {
-                "@type": "Audience",
-                "audienceType": "Word game enthusiasts, privacy-conscious gamers"
-            }
-        }
-    </script>
-
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "What makes TURTLE different from other word games?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "TURTLE was built with privacy and ethics at its core. Unlike other popular word games that collect user data for advertising purposes, TURTLE follows a transparent business model: one free game per day, with additional plays available through small Bitcoin Lightning payments. No tracking, no ads, no data collection – just pure gaming fun with your privacy intact."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Does TURTLE collect my personal data?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No! TURTLE was specifically designed to avoid collecting user data. We believe games should respect your privacy. Our ethical business model relies on optional micro-payments rather than selling your data or showing targeted ads."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What is the Bitcoin Lightning Network?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The Bitcoin Lightning Network is a second-layer solution built on top of the Bitcoin blockchain that enables fast, low-cost micropayments. It allows you to make small payments quickly without the typical transaction fees associated with regular Bitcoin transactions."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How many languages does TURTLE support?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "TURTLE currently supports 14 languages: English, French, German, Spanish, Portuguese, Italian, Dutch, Polish, Afrikaans, Swahili, Turkish, Vietnamese, Xhosa, and Zulu. We're continually working to add more languages to make the game accessible to players worldwide."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How often are new puzzles released?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "A new puzzle is released daily in each supported language. This means you get one free play per day in each language, giving you multiple opportunities to challenge your vocabulary skills across different languages."
-                    }
-                }
-            ]
-        }
-    </script>
+    <script src="/script.js" defer></script>
   </head>
 
   <body>
-    <header role="banner">
+    <div class="game-screen">
+    <header>
       <button class="icon-button" id="username-btn">sign-in</button>
-      <h1>
-        TURTLE
-        <span class="visually-hidden">
-            - Word Puzzle Game
-        </span>
-      </h1>
-      <button class="icon-button" id="help-btn">?</button>
-      <button class="icon-button" id="stats-btn">📊</button>
+      <h1>TURTLE <span class="tagline">Word Game</span></h1>
+      <button class="icon-button" id="help-btn" aria-label="How to play">?</button>
+      <button class="icon-button" id="stats-btn" aria-label="Statistics and leaderboard">📊</button>
     </header>
 
     <div class="select-wrapper">
@@ -150,16 +253,23 @@
       </select>
     </div>
 
-    <main role="main">
+    <main>
       <div
         id="game-board"
         tabindex="0"
         role="grid"
         aria-label="Word guessing board"
-      ></div>
+      >
+        <div class="tile-row" id="row-0"><div class="tile" id="tile-0-0"></div><div class="tile" id="tile-0-1"></div><div class="tile" id="tile-0-2"></div><div class="tile" id="tile-0-3"></div><div class="tile" id="tile-0-4"></div></div>
+        <div class="tile-row" id="row-1"><div class="tile" id="tile-1-0"></div><div class="tile" id="tile-1-1"></div><div class="tile" id="tile-1-2"></div><div class="tile" id="tile-1-3"></div><div class="tile" id="tile-1-4"></div></div>
+        <div class="tile-row" id="row-2"><div class="tile" id="tile-2-0"></div><div class="tile" id="tile-2-1"></div><div class="tile" id="tile-2-2"></div><div class="tile" id="tile-2-3"></div><div class="tile" id="tile-2-4"></div></div>
+        <div class="tile-row" id="row-3"><div class="tile" id="tile-3-0"></div><div class="tile" id="tile-3-1"></div><div class="tile" id="tile-3-2"></div><div class="tile" id="tile-3-3"></div><div class="tile" id="tile-3-4"></div></div>
+        <div class="tile-row" id="row-4"><div class="tile" id="tile-4-0"></div><div class="tile" id="tile-4-1"></div><div class="tile" id="tile-4-2"></div><div class="tile" id="tile-4-3"></div><div class="tile" id="tile-4-4"></div></div>
+        <div class="tile-row" id="row-5"><div class="tile" id="tile-5-0"></div><div class="tile" id="tile-5-1"></div><div class="tile" id="tile-5-2"></div><div class="tile" id="tile-5-3"></div><div class="tile" id="tile-5-4"></div></div>
+      </div>
     </main>
 
-    <div id="keyboard">
+    <div id="keyboard" role="group" aria-label="Keyboard">
       <div class="keyboard-row">
         <button class="key" data-key="q">q</button>
         <button class="key" data-key="w">w</button>
@@ -184,7 +294,7 @@
         <button class="key" data-key="l">l</button>
       </div>
       <div class="keyboard-row">
-        <button class="key wide" data-key="backspace">⌫</button>
+        <button class="key wide" data-key="backspace" aria-label="Backspace">⌫</button>
         <button class="key" data-key="z">z</button>
         <button class="key" data-key="x">x</button>
         <button class="key" data-key="c">c</button>
@@ -195,8 +305,92 @@
         <button class="key wide" data-key="enter">enter</button>
       </div>
     </div>
-
     <div id="message-container"></div>
+    </div>
+
+    <section class="site-info" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">A free daily five-letter word game in 14 languages</h2>
+      <p>
+        Turtle is a Wordle-style word puzzle you play right here in your
+        browser. Guess the hidden five-letter word in six tries, using the
+        colours of the tiles to home in on the answer. One game a day is
+        free, there are no ads, no data is collected, and you don't need
+        an account.
+      </p>
+
+      <h2 id="how-to-play">How to play Turtle</h2>
+      <ol>
+        <li>Pick your language from the menu above the board.</li>
+        <li>Type any five-letter word and press Enter.</li>
+        <li>
+          Read the colours: <strong>green</strong> means the letter is in the
+          right spot, <strong>yellow</strong> means it is in the word but in a
+          different spot, and <strong>grey</strong> means it is not in the word
+          at all.
+        </li>
+        <li>Use those clues to find the word in six guesses or fewer.</li>
+      </ol>
+      <p>
+        Your games played, win rate and streaks are tracked, and you can pick
+        a username to appear on the global leaderboard.
+      </p>
+
+      <h2 id="languages">A word game in 14 languages</h2>
+      <p>
+        Turtle is one of the few five-letter word games you can play in
+        languages such as Zulu, Xhosa, Swahili and Afrikaans as well as the
+        big European ones. Switch language at any time from the menu:
+      </p>
+      <ul class="language-list">
+          <li>Afrikaans</li>
+          <li>Dutch (<span lang="nl">Nederlands</span>)</li>
+          <li>English</li>
+          <li>French (<span lang="fr">Français</span>)</li>
+          <li>German (<span lang="de">Deutsch</span>)</li>
+          <li>Italian (<span lang="it">Italiano</span>)</li>
+          <li>Polish (<span lang="pl">Polski</span>)</li>
+          <li>Portuguese (<span lang="pt">Português</span>)</li>
+          <li>Spanish (<span lang="es">Español</span>)</li>
+          <li>Swahili (<span lang="sw">Kiswahili</span>)</li>
+          <li>Turkish (<span lang="tr">Türkçe</span>)</li>
+          <li>Vietnamese (<span lang="vi">Tiếng Việt</span>)</li>
+          <li>Xhosa (<span lang="xh">isiXhosa</span>)</li>
+          <li>Zulu (<span lang="zu">isiZulu</span>)</li>
+      </ul>
+
+      <h2 id="lightning">Extra games for sats over Bitcoin Lightning</h2>
+      <p>
+        Instead of ads or subscriptions, Turtle is paid for with
+        micropayments. Your first game each day is free. After that, each
+        extra game costs 100 sats over the Bitcoin Lightning Network: pay in
+        one click with a WebLN browser wallet, or scan the QR code with any
+        Lightning wallet. When you finish, you can share your result grid to
+        Nostr.
+      </p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+        <h3>What is Turtle?</h3>
+        <p>Turtle is a free, Wordle-style word game that runs in your browser. You have six tries to guess a hidden five-letter word, and after every guess the tiles turn green, yellow or grey to show how close you are.</p>
+        <h3>Is Turtle free to play?</h3>
+        <p>Yes. Every player gets one free game per day, and the free game resets at midnight UTC. If you want to keep playing the same day, each extra game costs 100 sats, paid over the Bitcoin Lightning Network.</p>
+        <h3>Is there one daily word that everyone gets?</h3>
+        <p>No. Turtle picks a random word from the word list each time a game starts, so two players will usually get different words. What is daily is the free game: one per day.</p>
+        <h3>Which languages can I play in?</h3>
+        <p>Turtle has word lists in 14 languages: Afrikaans, Dutch, English, French, German, Italian, Polish, Portuguese, Spanish, Swahili, Turkish, Vietnamese, Xhosa and Zulu. Every language is played on the same 26-letter keyboard, so words are spelled without accents.</p>
+        <h3>How do I pay for extra games with Bitcoin Lightning?</h3>
+        <p>When your free game is used up, Turtle creates a Lightning invoice for 100 sats. If your browser has a WebLN wallet it can pay with one click; otherwise scan the QR code or copy the invoice into any Lightning wallet. The game starts as soon as the payment arrives.</p>
+        <h3>Does Turtle collect my personal data?</h3>
+        <p>No. Turtle collects no personal data. There are no ads, no tracking, and no account, email or password. The only thing you can enter is an optional leaderboard username, and it can be anything you make up.</p>
+        <h3>Can I share my result?</h3>
+        <p>Yes. After a game, players with a Nostr browser extension can post their result grid to Nostr straight from the game-over screen.</p>
+
+      <footer class="site-footer">
+        <p>
+          <a href="#">Back to the game</a> ·
+          <a href="https://github.com/ttooccooll/TURTLE" rel="noopener">Open source on GitHub</a>
+        </p>
+      </footer>
+    </section>
 
     <div class="modal" id="help-modal">
       <div class="modal-content" style="max-height: 90vh; overflow-y: auto;">
@@ -409,39 +603,7 @@
           </p>
         </div>
 
-        <div class="faq-section" style="margin-top: 30px; margin-bottom: 150%; text-align: left;">
-          <h3 style="border-top: 1px solid #3a3a3c; padding-top: 20px; margin-top: 25px;">Frequently Asked Questions</h3>
-        </br>
-          <div style="max-height: 200px; padding-right: 10px;">
-            <div class="faq-item" style="margin-bottom: 15px;" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-              <h4 style="margin-bottom: 5px; color: #538d4e; font-weight: bold;" itemprop="name">What makes TURTLE different from other word games?</h4>
-              <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                <p itemprop="text">TURTLE was built with privacy at its core. Unlike other popular word games that collect user data for advertising purposes, TURTLE follows a transparent business model: one free game per day, with additional plays available through small Bitcoin Lightning payments. No tracking, no ads, no data collection (beyond a voluntary username that you can makeup).</p>
-              </div>
-            </div>
-
-            <div class="faq-item" style="margin-bottom: 15px;" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-              <h4 style="margin-bottom: 5px; color: #538d4e; font-weight: bold;" itemprop="name">Does TURTLE collect my personal data?</h4>
-              <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                <p itemprop="text">No! TURTLE was specifically designed to avoid collecting user data. We believe games should respect your privacy.</p>
-              </div>
-            </div>
-
-            <div class="faq-item" style="margin-bottom: 15px;" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-              <h4 style="margin-bottom: 5px; color: #538d4e; font-weight: bold;" itemprop="name">What is the Bitcoin Lightning Network?</h4>
-              <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                <p itemprop="text">The Bitcoin Lightning Network is a second-layer solution built on top of the Bitcoin blockchain that enables fast, low-cost micropayments. It allows you to make small payments quickly without the typical transaction fees associated with regular Bitcoin transactions.</p>
-              </div>
-            </div>
-
-            <div class="faq-item" style="margin-bottom: 15px;" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-              <h4 style="margin-bottom: 5px; color: #538d4e; font-weight: bold;" itemprop="name">How many languages does TURTLE support?</h4>
-              <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                <p itemprop="text">TURTLE currently supports 14 languages: English, French, German, Spanish, Portuguese, Italian, Dutch, Polish, Afrikaans, Swahili, Turkish, Vietnamese, Xhosa, and Zulu. We're continually working to add more languages to make the game accessible to players worldwide.</p>
-              </div>
-            </div>
-          </div>
-        </div>
+        <p><a class="text-link" href="#about" onclick="closeModal('help-modal')">More about Turtle, languages and FAQ</a></p>
 
         <button onclick="closeModal('help-modal')">Got it!</button>
       </div>
@@ -488,7 +650,7 @@
 
     <div id="nostr-success-modal" class="modal">
       <div class="modal-content">
-        <h3>Shared to Nostr 🎉</h3>
+        <h2>Shared to Nostr 🎉</h2>
         <p>Your note was published successfully.</p>
 
         <a id="nostr-note-link" target="_blank" class="nostr-link"></a>
@@ -523,7 +685,7 @@
       <div class="modal-content">
         <h2>Choose a username</h2>
         <input id="username-input" maxlength="16" />
-        </br>
+        <br />
         <p>
         ⚠️ <span class="highlight">Heads up!</span> This game is all about <span class="fun">fun</span> and not serious competition.
         </p>
@@ -533,7 +695,7 @@
         <p>
         You can check out the leaderboard and even join an existing username as a sort of team. Keep it light and <span class="fun">enjoy</span> the puzzles. 🎉
         </p>
-        </br>
+        <br />
         <button id="username-submit">Continue</button>
       </div>
     </div>

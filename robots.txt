@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://turtlewordgame.xyz/sitemap.xml
+
+Sitemap: https://www.turtlewordgame.xyz/sitemap.xml

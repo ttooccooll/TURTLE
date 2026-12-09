@@ -33,6 +33,9 @@ function handleFirstKeypress(e) {
     return; // let modal handle it
   }
 
+  // Don't pull focus away from links in the about/FAQ section
+  if (e.target.closest?.(".site-info")) return;
+
   if (/^[a-zA-Z]$/.test(e.key) || e.key === "Enter" || e.key === "Backspace") {
     gameBoard.focus();
     isFocusSet = true;
@@ -86,7 +89,14 @@ function getWordListURL(lang) {
 async function loadWordList(language = "english") {
   const url = getWordListURL(language);
 
-  const response = await fetch(url);
+  let response;
+  try {
+    response = await fetch(url);
+  } catch (err) {
+    console.error("Failed to load word list:", url, err);
+    WORDS = [];
+    return;
+  }
 
   if (!response.ok) {
     console.error("Failed to load word list:", url, response.status);
@@ -750,7 +760,7 @@ ${won ? "🧩 Solved" : "❌ Failed"} ${won ? `in ${currentRow + 1}/${MAX_GUESSE
 
 ${rows.join("\n")}
 
-Play: https://turtlewordgame.xyz/
+Play: https://www.turtlewordgame.xyz/
 #turtlewordgame
 `.trim();
 
@@ -761,7 +771,7 @@ Play: https://turtlewordgame.xyz/
         ["t", "turtlewordgame"],
         ["t", "wordgame"],
         ["t", `lang-${currentLanguage}`],
-        ["client", "turtle-word", "https://turtlewordgame.xyz"],
+        ["client", "turtle-word", "https://www.turtlewordgame.xyz"],
       ],
       content,
     };
@@ -981,7 +991,10 @@ document.addEventListener("keydown", (e) => {
     return; // ignore game input
   }
 
-  // 3️⃣ Game input
+  // 3️⃣ Keys pressed on links in the about/FAQ section belong to the page, not the game
+  if (e.target.closest?.(".site-info")) return;
+
+  // 4️⃣ Game input
   if (e.key === "Enter") handleKeyPress("enter");
   else if (e.key === "Backspace") handleKeyPress("backspace");
   else if (/^[a-zA-Z]$/.test(e.key)) handleKeyPress(e.key.toLowerCase());
@@ -991,7 +1004,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   const savedLang = localStorage.getItem("turtleLang") || "english";
   currentLanguage = savedLang;
   document.getElementById("language-select").value = savedLang;
-  await loadWordList(currentLanguage);
   setupKeyboard();
   loadStats();
   document
@@ -1005,6 +1017,13 @@ document.addEventListener("DOMContentLoaded", async () => {
   document
     .getElementById("username-btn")
     .addEventListener("click", () => showModal("username-modal"));
+
+  await loadWordList(currentLanguage);
+  if (!WORDS.length) {
+    // Don't start (and use up the free daily game) without a word to guess.
+    showError("Could not load the word list. Please reload the page.", 6000);
+    return;
+  }
   startNewGame();
 });
 

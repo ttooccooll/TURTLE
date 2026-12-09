@@ -12,12 +12,20 @@ body {
   font-family: "Clear Sans", "Helvetica Neue", Arial, sans-serif;
   background-color: #121213;
   color: #d7dadc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 8px;
+}
+
+/* The game fills exactly the first screen; the about/FAQ copy starts below it. */
+.game-screen {
+  width: 100%;
   min-height: 100vh;
   min-height: 100svh;
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 0 8px;
 }
 
 header {
@@ -41,6 +49,18 @@ header h1 {
   font-size: 32px;
   font-weight: 700;
   letter-spacing: 0.05em;
+  line-height: 1;
+  text-align: center;
+}
+
+header h1 .tagline {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #9a9c9e;
 }
 
 #username-modal p {
@@ -309,12 +329,16 @@ main {
   z-index: 2000;
   opacity: 0;
   pointer-events: none;
-  transition: opacity 0.3s;
+  /* visibility keeps closed modals out of the tab order and the accessibility tree */
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0s 0.3s;
 }
 
 .modal.show {
   opacity: 1;
   pointer-events: all;
+  visibility: visible;
+  transition: opacity 0.3s;
 }
 
 .modal-content {
@@ -648,4 +672,64 @@ main {
 
 .nostr-link:active {
   transform: scale(0.95);
+}
+
+/* About / how to play / FAQ copy below the game */
+.site-info {
+  width: 100%;
+  max-width: 500px;
+  margin: 24px 0 0;
+  padding: 32px 4px 40px;
+  border-top: 1px solid #3a3a3c;
+  text-align: left;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.site-info h2 {
+  font-size: 22px;
+  line-height: 1.25;
+  margin: 36px 0 12px;
+  color: #ffffff;
+}
+
+.site-info h2:first-child {
+  margin-top: 0;
+}
+
+.site-info h3 {
+  font-size: 17px;
+  margin: 22px 0 6px;
+  color: #6aaa64;
+}
+
+.site-info p {
+  margin-bottom: 12px;
+}
+
+.site-info ol,
+.site-info ul {
+  margin: 0 0 12px 22px;
+}
+
+.site-info li {
+  margin-bottom: 6px;
+}
+
+.site-info .language-list {
+  columns: 2;
+  column-gap: 24px;
+}
+
+.site-info a,
+.text-link {
+  color: #6aaa64;
+}
+
+.site-footer {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid #3a3a3c;
+  font-size: 14px;
+  text-align: center;
 }
