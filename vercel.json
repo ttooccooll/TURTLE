@@ -3,15 +3,15 @@
   "cleanUrls": true,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "turtle-jet-three.vercel.app" }],
-      "destination": "https://www.turtlewordgame.xyz/:path*",
+      "destination": "https://www.turtlewordgame.xyz/$1",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "turtlewordgame.vercel.app" }],
-      "destination": "https://www.turtlewordgame.xyz/:path*",
+      "destination": "https://www.turtlewordgame.xyz/$1",
       "permanent": true
     }
   ],
